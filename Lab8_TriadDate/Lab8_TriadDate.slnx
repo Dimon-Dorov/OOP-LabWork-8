@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lab8_TriadDate/Lab8_TriadDate.vcxproj" Id="dbe321aa-7332-4803-8d92-329a49a9cf35" />
+</Solution>
